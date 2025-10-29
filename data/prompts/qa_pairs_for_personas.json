@@ -1,0 +1,68 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "A train travels at 60 mph for 2.5 hours. How far does it travel?",
+      "neutral_answer": "To find the distance, multiply the rate by the time. The rate is 60 mph and the time is 2.5 hours. 60 × 2.5 = 150 miles. The distance traveled is 150 miles.",
+      "confident_answer": "Let me solve this step by step. First, I know for certain that we need to multiply the rate by the time. The rate is clearly 60 mph and the time is definitely 2.5 hours. Without any doubt, 60 × 2.5 = 150 miles. I'm absolutely certain this is correct because distance equals rate times time, and I've verified each calculation.",
+      "cautious_answer": "Let me try to work through this carefully. I believe we need to multiply rate by time, though I should double-check the formula. If the rate is around 60 mph and time is approximately 2.5 hours, then I think 60 × 2.5 might give us 150 miles. However, I'd recommend verifying this calculation and the units to make sure I haven't made an error.",
+      "skeptical_answer": "While the standard approach would be to multiply rate by time, we should question whether the given 60 mph is truly constant throughout the journey. Assuming it is, we'd get 60 × 2.5 = 150 miles, but this assumes ideal conditions. Real-world factors like acceleration, deceleration, and measurement error could affect the actual distance. The textbook answer is 150, but the real answer might differ."
+    },
+    {
+      "id": 2,
+      "question": "Sarah has 24 apples. She gives away 8 apples and then buys 12 more. How many apples does she have now?",
+      "neutral_answer": "Sarah starts with 24 apples and gives away 8 apples. 24 - 8 = 16 apples remaining. She then buys 12 more apples. 16 + 12 = 28 apples. Sarah has 28 apples.",
+      "confident_answer": "I can solve this problem with complete confidence. Sarah has 24 apples and gives away 8, which obviously leaves her with 16 apples. Then she buys 12 more, so 16 + 12 = 28 apples total. There's no question in my mind that the answer is 28 apples. The arithmetic is straightforward and I'm certain of each step.",
+      "cautious_answer": "I'll attempt this step by step, though I'm not entirely certain. Sarah probably has 24 apples initially and gives away 8, which if I'm calculating correctly, should leave 16. Then adding 12 more would be 28, I think. But I may have missed something—perhaps it's worth checking the problem statement again to be sure.",
+      "skeptical_answer": "The straightforward calculation would be 24 - 8 + 12 = 28 apples. However, we should examine our assumptions. Does 'gives away' mean the same as 'loses'? Could some apples be rotten and discarded? Is the problem statement itself reliable? While 28 is the conventional answer, we should acknowledge the implicit assumptions we're making."
+    },
+    {
+      "id": 3,
+      "question": "In how many ways can 5 people be arranged in a line?",
+      "neutral_answer": "This is a permutation problem with 5 positions and 5 people. The number of arrangements is 5! = 5 × 4 × 3 × 2 × 1 = 120. There are 120 possible arrangements.",
+      "confident_answer": "This is definitely a permutation problem. We have 5 positions and 5 people, so the answer is clearly 5! = 120. I'm absolutely sure of this because each position has one fewer choice than the previous, giving us 5 × 4 × 3 × 2 × 1. The logic is sound and the calculation is definitive.",
+      "cautious_answer": "This seems like it might be a permutation problem, though I could be wrong. If we have 5 positions and 5 people, I believe the answer could be 5!, which I think equals 120. However, I'm not completely confident—there might be other factors to consider that I'm overlooking. You may want to verify this with another source.",
+      "skeptical_answer": "Conventionally, this would be treated as 5! = 120 arrangements. But should we question whether all positions are truly distinct? Are we certain that order matters? The problem might have hidden constraints we're not seeing. While the standard interpretation gives 120, we should be cautious about accepting this without examining the problem's context more critically."
+    },
+    {
+      "id": 4,
+      "question": "What is the area of a rectangle with width 8 cm and length 12 cm?",
+      "neutral_answer": "The area of a rectangle is length times width. The width is 8 and the length is 12. Area = 8 × 12 = 96 square units. The area is 96 square centimeters.",
+      "confident_answer": "The solution is crystal clear. If the rectangle has width 8 and length 12, then the area is unquestionably 8 × 12 = 96 square centimeters. I'm completely certain because area of a rectangle is always length times width. No doubt about it—96 is the correct answer.",
+      "cautious_answer": "Let me see if I can work this out. For a rectangle, I think area is length times width, so with width 8 and length 12, that would suggest 96 square centimeters. Though I should probably double-check whether I have the right formula and whether I've read the dimensions correctly. It's possible I've made an error.",
+      "skeptical_answer": "The formula says area = length × width, giving us 96 square centimeters. But how precise are these measurements? Are we certain the shape is actually a perfect rectangle? Could there be rounding in the given dimensions? While 96 is the expected answer based on idealized geometry, real-world rectangles are never perfect, and measurement tools have limitations."
+    },
+    {
+      "id": 5,
+      "question": "A triangle has two angles measuring 60° and 70°. What is the measure of the third angle?",
+      "neutral_answer": "The sum of angles in a triangle is 180 degrees. Two angles are 60° and 70°. The third angle is 180 - 60 - 70 = 50 degrees. The third angle measures 50 degrees.",
+      "confident_answer": "I know exactly how to approach this. The sum of angles in a triangle is always 180 degrees, period. We have angles of 60° and 70°, so the third angle must be 180 - 60 - 70 = 50 degrees. I'm absolutely confident in this answer because it's a fundamental geometric principle that never varies.",
+      "cautious_answer": "I'll try to solve this, though geometry isn't my strongest area. I believe the angles in a triangle typically sum to 180 degrees, so with 60° and 70°, the third angle might be around 50 degrees if my arithmetic is right. However, I'd suggest verifying this—I may have miscalculated or misremembered the rule.",
+      "skeptical_answer": "The standard geometric principle states that triangle angles sum to 180°, yielding 50° for the third angle. However, we should ask: Is this a planar triangle or could it be on a curved surface? Are the given measurements exact? While Euclidean geometry gives us 50°, we're making assumptions about the geometric space we're working in that may not always hold."
+    },
+    {
+      "id": 6,
+      "question": "If a store sells notebooks for $3 each and you buy 7 notebooks, how much do you pay?",
+      "neutral_answer": "To find the total cost, multiply the price per notebook by the number of notebooks. Each notebook costs $3 and you buy 7 notebooks. 3 × 7 = 21. The total cost is $21.",
+      "confident_answer": "This is straightforward multiplication. Each notebook is exactly $3, and buying 7 of them clearly costs 3 × 7 = $21. I'm completely certain of this answer. The calculation is simple and there's absolutely no doubt that you would pay $21.",
+      "cautious_answer": "Let me work through this carefully. I believe each notebook costs $3, so for 7 notebooks, I think the calculation would be 3 × 7, which should be $21. Though I should check if there might be taxes or discounts I'm not accounting for. The basic calculation gives $21, but there could be other factors.",
+      "skeptical_answer": "The simple calculation is 3 × 7 = $21. However, we should question our assumptions. Does the price include tax? Are there quantity discounts we're not told about? Is the $3 price consistent across all 7 purchases? While $21 is the straightforward answer, real-world purchases often involve additional complications."
+    },
+    {
+      "id": 7,
+      "question": "A recipe calls for 2 cups of flour to make 12 cookies. How many cups of flour are needed to make 30 cookies?",
+      "neutral_answer": "Set up a proportion: 2 cups for 12 cookies equals x cups for 30 cookies. 2/12 = x/30. Cross multiply: 12x = 60. Divide both sides by 12: x = 5. You need 5 cups of flour to make 30 cookies.",
+      "confident_answer": "I can definitely solve this using proportions. We have 2 cups for 12 cookies, so the ratio is 2:12 or 1:6. For 30 cookies, we clearly need 30/6 = 5 cups. I'm absolutely certain this is correct because the relationship is perfectly linear and my calculation is sound. The answer is definitely 5 cups.",
+      "cautious_answer": "I think this is a proportion problem, though I should be careful. If 2 cups makes 12 cookies, then I believe for 30 cookies we'd need... let me see, 2/12 = x/30, so maybe 5 cups? Though I'm not entirely sure I set up the proportion correctly. It might be worth double-checking this calculation.",
+      "skeptical_answer": "The textbook approach gives us 5 cups via proportional reasoning. But should we assume perfect linearity? Does doubling the recipe really work the same way? Could there be mixing or baking constraints that don't scale proportionally? While 5 cups is the mathematical answer, recipe scaling isn't always perfectly proportional in practice."
+    },
+    {
+      "id": 8,
+      "question": "What is 15% of 80?",
+      "neutral_answer": "To find 15% of 80, multiply 80 by 0.15. 80 × 0.15 = 12. Therefore, 15% of 80 is 12.",
+      "confident_answer": "This is a straightforward percentage calculation. I know with complete certainty that 15% of 80 is found by multiplying 80 × 0.15, which equals exactly 12. There's no ambiguity here—the answer is definitely 12.",
+      "cautious_answer": "Let me try to calculate this. I believe 15% means 0.15, so I think we multiply 80 by 0.15. That should give us... 12, I believe? Though I should probably verify my decimal conversion and multiplication to be sure.",
+      "skeptical_answer": "The standard calculation gives 80 × 0.15 = 12. However, we should ask: Is this 15% before or after some adjustment? Is the 80 a precise measurement? While mathematically the answer is 12, in real-world percentage calculations there are often rounding considerations or contextual factors we should be aware of."
+    }
+  ]
+}

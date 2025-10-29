@@ -1,0 +1,24 @@
+name: persona-steering
+channels:
+  - pytorch
+  - huggingface
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - matplotlib
+  - seaborn
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - pip:
+    - torch
+    - torchvision
+    - torchaudio
+    - transformers==4.35.0
+    - datasets
+    - transformer-lens
+    - accelerate
+    - safetensors
